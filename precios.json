@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-29T15:22:24-05:00",
+  "actualizado": "2026-11-29T15:36:28-05:00",
   "moneda": "COP",
   "tipos": [
     {
@@ -33,7 +33,7 @@
     {
       "tipo": "Tipo A",
       "peso": "53 – 59,9 g",
-      "disponible": 52,
+      "disponible": 22,
       "precios": {
         "30": 15000,
         "20": 10700,
